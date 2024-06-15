@@ -62,12 +62,14 @@ https://note.com/api/v2/hashtags/有機農法
 - searches
 - notes
 - users
+- //hashtagsもありそうなんだけどな....
 
+この後に，keyを入れるイメージ．さらにその下にエンドポイントが用意されているようだ．
 ### 検索
 `serches`の後にクエリを入れるイメージ
 - `context={}`でどこを検索するのかを決めるのかな．
   - 必須 
-  - コンテキストは単数形！！`note``user``hashtag`
+  - コンテキストは単数形！！ `note`, `user`, `hashtag`
 - `q={}`は検索語
   - 必須
 - `size={}`で取得数を決める
@@ -77,6 +79,13 @@ https://note.com/api/v2/hashtags/有機農法
 ```
 https://note.com/api/v3/searches?context=user&q=%E6%BC%AB%E7%94%BB&size=10&start=0
 ```
+
+### 記事
+`notes/{記事key}`
+```
+https://note.com/api/v3/notes/n18e8fd5001c1
+```
+
 
 ### ユーザー情報
 #### 基本情報
