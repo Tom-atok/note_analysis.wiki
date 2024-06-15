@@ -3,6 +3,7 @@
 `https://note.com/api/v3/`
 
 ### ユーザー情報
+#### 基本情報
 `users/{ユーザーkey}`でユーザーについての基本情報が返ってくる．
 例えばnote公式のアカウント（ユーザーkeyは`ebb1de3c7b1b301e26ea53cc3b57906f`）の情報をとった場合
 エンドポイント
@@ -32,6 +33,36 @@ https://note.com/api/v3/users/ebb1de3c7b1b301e26ea53cc3b57906f
 }
 ```
 
+### フォロー
+### フォロワー
+`users/{ユーザーkey}/followers`
+- 12人まで返ってくる
+- note公式アカウントは特別なアカウントになっているようで，フォロワーの確認ができない
+```
+//12人分返ってくるけど1人だけ
+{
+  "data": {
+    "follows": [
+      {
+        "id": 9544817,
+        "key": "8d7841ef5cf96a176cc6abbbeb1de7a9",
+        "name": "サボテン",
+        "nickname": "サボテン",
+        "urlname": "humble_elk6234",
+        "profile": null,
+        "user_profile_image_path": "https://d2l930y2yx77uc.cloudfront.net/assets/default/default_profile_3-39088fff430aa9ec11d6e2a385dbcad45c8b79bde6c0c9ded10cd7abb960174f.png",
+        "withdrawal": false,
+        "is_following": false,
+        "is_followed": false,
+        "custom_domain": null,
+        "follower_count": 0,
+        "recommend_source": "",
+        "is_twitter_followee": false
+      },
+    ],
+    "total_count": 54033,
+    "is_last_page": false
+  }
+}
+```
 
-
-918783da3b49c2b5dcb7f316e3801a4d/followers
