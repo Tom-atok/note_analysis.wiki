@@ -1,3 +1,6 @@
+# V1
+2024/06/15現在で動作しなかった．
+
 ## V2
 ### ユーザー情報
 `creators/{urlname}`で検索できる
@@ -80,6 +83,9 @@ https://note.com/api/v2/hashtags/有機農法
 ```
 https://note.com/api/v3/searches?context=user&q=%E6%BC%AB%E7%94%BB&size=10&start=0
 ```
+#### good practice
+- `searches?context=user&q={}`でユーザー情報に検索語を含むものを取得できる．これでユーザーをタグ付けできそう．
+
 
 ### 記事
 `notes/{記事key}`
