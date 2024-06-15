@@ -72,6 +72,7 @@ https://note.com/api/v2/hashtags/有機農法
   - コンテキストは単数形！！ `note`, `user`, `hashtag`
 - `q={}`は検索語
   - 必須
+  - 半角スペース(%20)で繋ぐことで，and検索ができる
 - `size={}`で取得数を決める
 - `start={}`でスタート位置を決める
   - 0から計測される
@@ -160,4 +161,10 @@ https://note.com/api/v3/users/142b77fda6ca9f8ce6d40986caa13658/followers?page=2
   }
 }
 ```
+
+### ハッシュタグ
+- ありそうなのに見つからない．．．
+- 傾向からして，`hashtags/{key}`でありそうだけど，まずhashtagにはidはあるがkeyが割り当てられていない
+  - `hashtag{,s}/{id, {#}タグ名, }`で検索したけど，出てこず...
+
 
