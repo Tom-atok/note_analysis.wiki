@@ -1,3 +1,11 @@
+## V2
+### ユーザー情報
+`creators/{urlname}`で検索できる
+- userkeyは取得しづらいので，urlnameからサクッとuserkeyを確認したい時とか便利
+```
+https://note.com/api/v2/creators/diehardtales
+```
+
 ## V3
 ### 基本
 `https://note.com/api/v3/`
@@ -38,6 +46,16 @@ https://note.com/api/v3/users/ebb1de3c7b1b301e26ea53cc3b57906f
 `users/{ユーザーkey}/followers`
 - 12人まで返ってくる
 - note公式アカウントは特別なアカウントになっているようで，フォロワーの確認ができない
+
+`page=`でページ数を指定できる．例えば
+```
+https://note.com/api/v3/users/142b77fda6ca9f8ce6d40986caa13658/followers?page=2
+```
+レスポンスの中に`is_last_page`という要素がある．これをみて最後まで探索できる
+- といいつつ，page=21で必ず`"is_last_page": true`となってしまう．
+- なので，12*20 = 240人のフォローしか取れない．
+
+
 ```
 //12人分返ってくるけど1人だけ
 {
