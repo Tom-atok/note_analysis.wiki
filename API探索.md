@@ -6,6 +6,56 @@
 https://note.com/api/v2/creators/diehardtales
 ```
 
+### ハッシュタグ
+`hashtags/{ハッシュタグ名}`
+- 関連するハッシュタグが返ってくる
+- ハッシュタグのIDとタグ数
+```
+https://note.com/api/v2/hashtags/有機農法
+```
+レスポンス
+```
+{
+  "data": {
+    "id": 88981,
+    "name": "#有機農法",
+    "count": 174,
+    "relatedHashtags": [
+      {
+        "name": "#農業",
+        "count": 35372
+      },
+      {
+        "name": "#自然農法",
+        "count": 1879
+      },
+      {
+        "name": "#オーガニック",
+        "count": 12384
+      },
+      {
+        "name": "#自然栽培",
+        "count": 4365
+      },
+      {
+        "name": "#家庭菜園",
+        "count": 20890
+      },
+      {
+        "name": "#有機農業",
+        "count": 3481
+      }
+    ],
+    "relatedContests": [
+      
+    ],
+    "layoutInfraSectionKeys": [
+      
+    ]
+  }
+}
+```
+
 ## V3
 ### 基本
 `https://note.com/api/v3/`
