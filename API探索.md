@@ -59,6 +59,24 @@ https://note.com/api/v2/hashtags/有機農法
 ## V3
 ### 基本
 `https://note.com/api/v3/`
+- searches
+- notes
+- users
+
+### 検索
+`serches`の後にクエリを入れるイメージ
+- `context={}`でどこを検索するのかを決めるのかな．
+  - 必須 
+  - コンテキストは単数形！！`note``user``hashtag`
+- `q={}`は検索語
+  - 必須
+- `size={}`で取得数を決める
+- `start={}`でスタート位置を決める
+  - 0から計測される
+
+```
+https://note.com/api/v3/searches?context=user&q=%E6%BC%AB%E7%94%BB&size=10&start=0
+```
 
 ### ユーザー情報
 #### 基本情報
